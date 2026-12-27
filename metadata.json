@@ -1,0 +1,6 @@
+{
+  "name": "ZOREX Van POS",
+  "description": "Field Sales & Van Distribution POS app with offline-first Google Sheets ERP sync, route & credit management, and Bluetooth thermal receipt printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
